@@ -23,7 +23,7 @@ Academic project focused on generating vulnerability-specific code and isolated 
 - Vulnerability reproduction and exploit-oriented validation
 - Support for multiple libraries and programming languages
 
-### [CI/CD Pipeline — Software Systems Project](https://github.com/billy-esteves/ss_project1_source_code)
+### [CI/CD Pipeline — Secure Software Project](https://github.com/billy-esteves/ss_project1_source_code)
 
 Implemented the complete CI/CD pipeline for a software systems project, covering the automation of the software delivery workflow.
 
