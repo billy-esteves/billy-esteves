@@ -23,6 +23,14 @@ Academic project focused on generating vulnerability-specific code and isolated 
 - Vulnerability reproduction and exploit-oriented validation
 - Support for multiple libraries and programming languages
 
+### [GeoDummy — Secure Execution & Geospatial Data Management](https://github.com/billy-esteves/GeoDummy)
+
+Contributed to a team-developed academic project focused on geospatial data management, with particular emphasis on improving the security and maintainability of the application.
+
+- Implemented secure endpoint execution by isolating runtime processes within Docker containers.
+- Used containerization to provide isolated execution environments and reduce risks associated with running external operations.
+- Refactored and organized code to improve readability, maintainability and overall code structure.
+
 ### [CI/CD Pipeline — Secure Software Project](https://github.com/billy-esteves/ss_project1_source_code)
 
 Implemented the complete CI/CD pipeline for a software systems project, covering the automation of the software delivery workflow.
